@@ -1,0 +1,41 @@
+{
+  "name": "mcbl-docs",
+  "version": "1.0.0",
+  "description": "GitBook documentation for MCBL project",
+  "main": "index.js",
+  "scripts": {
+    "serve": "gitbook serve",
+    "build": "gitbook build",
+    "install-gitbook": "npm install gitbook-cli -g",
+    "setup": "gitbook install",
+    "dev": "gitbook serve --port 4000",
+    "clean": "rimraf _book",
+    "deploy": "npm run clean && npm run build",
+    "pdf": "gitbook pdf . ./book.pdf",
+    "epub": "gitbook epub . ./book.epub",
+    "mobi": "gitbook mobi . ./book.mobi"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spreta-team/mcblDocs.git"
+  },
+  "keywords": [
+    "gitbook",
+    "documentation",
+    "mcbl",
+    "docs"
+  ],
+  "author": "Spreta Team",
+  "license": "MIT",
+  "devDependencies": {
+    "gitbook-cli": "^2.3.2",
+    "rimraf": "^3.0.2"
+  },
+  "dependencies": {
+    "gitbook": "^3.2.3"
+  },
+  "engines": {
+    "node": ">=12.0.0",
+    "npm": ">=6.0.0"
+  }
+}

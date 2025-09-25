@@ -1,0 +1,28 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  previous/page: new-folder/page.md
+
+plugins:
+  - search
+  - sharing
+  - fontsettings
+  - theme-default
+
+pluginsConfig:
+  sharing:
+    facebook: true
+    twitter: true
+    google: false
+    weibo: false
+    instapaper: false
+    vk: false
+    all: ['facebook', 'google', 'twitter', 'weibo', 'instapaper']
+  fontsettings:
+    theme: 'white'
+    family: 'sans'
+    size: 2

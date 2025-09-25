@@ -1,0 +1,41 @@
+{
+  "title": "My GitBook Documentation",
+  "description": "A comprehensive documentation built with GitBook",
+  "author": "Your Name",
+  "language": "ko",
+  "gitbook": ">=3.2.0",
+  "plugins": [
+    "search",
+    "sharing",
+    "fontsettings",
+    "theme-default",
+    "highlight",
+    "copy-code-button",
+    "prism",
+    "-lunr",
+    "-search",
+    "search-plus"
+  ],
+  "pluginsConfig": {
+    "sharing": {
+      "facebook": true,
+      "twitter": true,
+      "google": false,
+      "weibo": false,
+      "instapaper": false,
+      "vk": false,
+      "all": ["facebook", "google", "twitter", "weibo", "instapaper"]
+    },
+    "fontsettings": {
+      "theme": "white",
+      "family": "sans",
+      "size": 2
+    },
+    "theme-default": {
+      "showLevel": false
+    }
+  },
+  "variables": {
+    "version": "1.0.0"
+  }
+}
